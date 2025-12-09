@@ -1,0 +1,269 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Zazueta Finish Carpentry — Precision Trim & Built-ins</title>
+<meta name="description" content="Zazueta Finish Carpentry — expert trim, crown molding, built-ins, door & window casing. Serving the Bay Area." />
+<link rel="stylesheet" href="styles.css" />
+<link rel="icon" href="data:;base64,iVBORw0KGgo=" />
+<!-- Open Graph -->
+<meta property="og:title" content="Zazueta Finish Carpentry — Precision Trim & Built-ins" />
+<meta property="og:description" content="Finish carpentry: trim, crown molding, built-ins, door & window casing. Serving the Bay Area." />
+<meta property="og:image" content="images/og-image.jpg" />
+<meta property="og:type" content="website" />
+<!-- Structured data (LocalBusiness) -->
+<script type="application/ld+json">
+{
+"@context": "https://schema.org",
+"@type": "LocalBusiness",
+"name": "Zazueta Finish Carpentry",
+"image": "https://example.com/images/og-image.jpg",
+"telephone": "+1-555-555-5555",
+"address": {
+"@type": "PostalAddress",
+"addressLocality": "San Jose",
+"addressRegion": "CA",
+"postalCode": "951xx",
+"addressCountry": "US"
+},
+"url": "https://zazuetafinishcarpentry.example",
+"priceRange": "$$"
+}
+</script>
+</head>
+<body>
+<header class="site-header">
+<div class="container header-inner">
+<a href="#home" class="brand" aria-label="Zazueta Finish Carpentry">Zazueta Finish Carpentry</a>
+<button id="navToggle" class="nav-toggle" aria-controls="mainNav" aria-expanded="false" aria-label="Open navigation">
+☰
+</button>
+<nav id="mainNav" class="main-nav" role="navigation">
+<ul>
+<li><a href="#services">Services</a></li>
+<li><a href="#portfolio">Portfolio</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#testimonials">Testimonials</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+</nav>
+<a class="phone-cta" href="tel:+15555555555" aria-label="Call us">+1 (555) 555-5555</a>
+</div>
+</header>
+
+<main>
+<!-- Hero -->
+<section id="home" class="hero" aria-labelledby="hero-title">
+<div class="container hero-inner">
+<div class="hero-text">
+<h1 id="hero-title">Precision Finish Carpentry — Doors, Trim & Custom Built-ins</h1>
+<p class="lead">Custom interior millwork, seamless trim installation, and handcrafted built-ins for homes throughout the Bay Area.</p>
+<div class="hero-ctas">
+<a href="#contact" class="btn btn-primary">Get a Free Quote</a>
+<a href="#portfolio" class="btn btn-outline">View Portfolio</a>
+</div>
+<ul class="hero-features" aria-hidden="true">
+<li>Licensed & insured</li>
+<li>Free on-site estimates</li>
+<li>10+ years experience</li>
+</ul>
+</div>
+<div class="hero-photo" aria-hidden="true">
+<!-- Replace with your best project photo -->
+<img src="images/hero-sample.jpg" alt="Custom oak built-in with trim and crown molding" />
+</div>
+</div>
+</section>
+
+<!-- Services -->
+<section id="services" class="section services container" aria-labelledby="services-title">
+<h2 id="services-title">Our Services</h2>
+<p class="section-sub">Quality finish carpentry for interior spaces — detail-focused, reliable work.</p>
+
+<div class="services-grid">
+<article class="service-card">
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 13h18v8H3zM7 3h10v8H7z"/></svg>
+<h3>Trim & Baseboards</h3>
+<p>Precise install and seamless transitions — modern or traditional profiles.</p>
+</article>
+
+<article class="service-card">
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h18v4H3zM3 9h18v12H3z"/></svg>
+<h3>Crown Molding</h3>
+<p>Clean miters, hidden fasteners, and perfectly aligned seams for a polished finish.</p>
+</article>
+
+<article class="service-card">
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 3h16v18H4z"/></svg>
+<h3>Doors & Casings</h3>
+<p>Hanging, trimming, and casing doors — prehung or retrofit with tight clearances.</p>
+</article>
+
+<article class="service-card">
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v2H4zM4 9h16v10H4z"/></svg>
+<h3>Built-ins & Shelving</h3>
+<p>Custom cabinetry and bookcases tailored to your space and style.</p>
+</article>
+
+<article class="service-card">
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l9 21H3z"/></svg>
+<h3>Stair Trim & Railings</h3>
+<p>Newel posts, handrails, and stair skirt boards with accurate alignment and finish.</p>
+</article>
+
+<article class="service-card">
+<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 3h18v2H3zM3 7h18v14H3z"/></svg>
+<h3>Paneling & Wainscoting</h3>
+<p>Decorative panels and wainscoting cuts that add character and value to rooms.</p>
+</article>
+</div>
+</section>
+
+<!-- Portfolio -->
+<section id="portfolio" class="section portfolio container" aria-labelledby="portfolio-title">
+<h2 id="portfolio-title">Portfolio</h2>
+<p class="section-sub">Selected projects — click to enlarge.</p>
+
+<div class="gallery-grid" id="gallery">
+<!-- Replace src with your photos -->
+<figure class="gallery-item">
+<img src="images/portfolio1.jpg" alt="Custom oak built-in with shelves" data-large="images/portfolio1-large.jpg" />
+<figcaption>Custom oak built-in — San Jose, CA</figcaption>
+</figure>
+
+<figure class="gallery-item">
+<img src="images/portfolio2.jpg" alt="Crown molding and trim in dining room" data-large="images/portfolio2-large.jpg" />
+<figcaption>Dining room crown molding — Cupertino</figcaption>
+</figure>
+
+<figure class="gallery-item">
+<img src="images/portfolio3.jpg" alt="Window casing and sill" data-large="images/portfolio3-large.jpg" />
+<figcaption>Window casing replacement — Mountain View</figcaption>
+</figure>
+
+<figure class="gallery-item">
+<img src="images/portfolio4.jpg" alt="Built-in desk and shelving" data-large="images/portfolio4-large.jpg" />
+<figcaption>Home office built-in — Los Gatos</figcaption>
+</figure>
+
+<figure class="gallery-item">
+<img src="images/portfolio5.jpg" alt="Stair newel post and handrail" data-large="images/portfolio5-large.jpg" />
+<figcaption>Stair trim and rail — San Mateo</figcaption>
+</figure>
+
+<figure class="gallery-item">
+<img src="images/portfolio6.jpg" alt="Wainscoting detail in hallway" data-large="images/portfolio6-large.jpg" />
+<figcaption>Wainscoting detail — Palo Alto</figcaption>
+</figure>
+</div>
+</section>
+
+<!-- Lightbox -->
+<div id="lightbox" class="lightbox" aria-hidden="true" role="dialog" aria-modal="true">
+<button id="lightboxClose" class="lightbox-close" aria-label="Close">✕</button>
+<img id="lightboxImg" src="" alt="" />
+<p id="lightboxCaption" class="lightbox-caption"></p>
+</div>
+
+<!-- About -->
+<section id="about" class="section about container" aria-labelledby="about-title">
+<h2 id="about-title">About — Zazueta Finish Carpentry</h2>
+<div class="about-grid">
+<div>
+<p><strong>Owner: Christopher Zazueta</strong> — Finish carpenter with over 10 years of experience creating precise trim, custom built-ins, and high-end interior millwork. We prioritize clean lines, tight gaps, and durable installations.</p>
+<p>We serve homes across the Bay Area with free on-site estimates and clear project timelines. Licensed and insured for your peace of mind.</p>
+<ul>
+<li>Free estimates & transparent quotes</li>
+<li>Locally sourced materials as requested</li>
+<li>Warranty on workmanship</li>
+</ul>
+</div>
+<div>
+<img src="images/about-portrait.jpg" alt="Christopher Zazueta, owner of Zazueta Finish Carpentry" />
+</div>
+</div>
+</section>
+
+<!-- Testimonials -->
+<section id="testimonials" class="section testimonials container" aria-labelledby="testimonials-title">
+<h2 id="testimonials-title">What clients say</h2>
+<div class="testimonials-grid">
+<blockquote>
+<p>"Christopher did incredible work on our trim and built-ins. The attention to detail was outstanding."</p>
+<cite>— Sarah B., San Jose</cite>
+</blockquote>
+
+<blockquote>
+<p>"Punctual, clean, and the finished product looked custom. Highly recommend for interior carpentry."</p>
+<cite>— Marco R., Palo Alto</cite>
+</blockquote>
+</div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="section contact container" aria-labelledby="contact-title">
+<h2 id="contact-title">Contact & Request a Quote</h2>
+<div class="contact-grid">
+<form id="contactForm" class="contact-form" action="javascript:void(0)" aria-label="Contact form">
+<label for="name">Full name</label>
+<input id="name" name="name" required />
+
+<label for="email">Email</label>
+<input id="email" name="email" type="email" required />
+
+<label for="phone">Phone</label>
+<input id="phone" name="phone" type="tel" />
+
+<label for="service">Service interested in</label>
+<select id="service" name="service">
+<option>Trim & Baseboards</option>
+<option>Crown Molding</option>
+<option>Built-ins</option>
+<option>Doors & Casings</option>
+<option>Other</option>
+</select>
+
+<label for="message">Project details</label>
+<textarea id="message" name="message" rows="4" placeholder="Square footage, materials, timeline..." required></textarea>
+
+<div class="form-actions">
+<button type="submit" class="btn btn-primary">Send Request</button>
+<button id="mailtoBtn" type="button" class="btn btn-outline">Email Directly</button>
+</div>
+
+<p class="form-note">We'll reply within 2 business days. Prefer a phone call? Call <a href="tel:+15555555555">+1 (555) 555-5555</a>.</p>
+</form>
+
+<div class="contact-info" aria-hidden="false">
+<h3>Service area</h3>
+<p>San Jose, Santa Clara, Sunnyvale, Palo Alto, Mountain View, Los Gatos, Cupertino, and surrounding Bay Area cities.</p>
+
+<h3>Business</h3>
+<p><strong>Phone:</strong> <a href="tel:+15555555555">+1 (555) 555-5555</a><br />
+<strong>Email:</strong> <a href="mailto:hello@zazuetafinish.example">hello@zazuetafinish.example</a></p>
+
+<h3>Find us</h3>
+<!-- Replace src with your Google Maps embed URL -->
+<div class="map-placeholder" aria-hidden="true">
+<iframe title="Service area map" src="https://www.google.com/maps/embed?pb=!1m18" loading="lazy"></iframe>
+</div>
+</div>
+</div>
+</section>
+</main>
+
+<footer class="site-footer">
+<div class="container footer-inner">
+<p>© <span id="year"></span> Zazueta Finish Carpentry · Licensed & Insured</p>
+<ul class="social">
+<li><a href="#" aria-label="Instagram">Instagram</a></li>
+<li><a href="#" aria-label="Facebook">Facebook</a></li>
+<li><a href="#" aria-label="Houzz">Houzz</a></li>
+</ul>
+</div>
+</footer>
+
+<script src="scripts.js" defer></script>
+</body>
+</html>
